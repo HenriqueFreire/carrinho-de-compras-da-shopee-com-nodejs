@@ -18,8 +18,9 @@ await cartService.addItem(myCart, item2);
 // await cartService.deleteItem(myCart, item2.name);
 // await cartService.deleteItem(myCart, item1.name);
 
-// remover um item pelo índice visual (1-based)
-await cartService.removeItem(myCart, 1);
+// remove duas unidades do item 2 (3x -> 1x)
+await cartService.removeItem(myCart, item2);
+await cartService.removeItem(myCart, item2);
 
 await cartService.displaycart(myCart);
 await cartService.calculateTotal(myCart);
