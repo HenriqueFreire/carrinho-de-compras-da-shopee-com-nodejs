@@ -15,7 +15,13 @@ async function calculateTotal(userCart) {
 }
 
 // -> deletar item do carrinho
-async function deleteItem(userCart, name) {}
+async function deleteItem(userCart, name) {
+  const index = userCart.findIndex((item) => item.name === name);
+
+  if (index !== -1) {
+    userCart.splice(index, 1);
+  }
+}
 
 // -> remover um item - diminui um item
 async function removeItem(userCart, index) {}
