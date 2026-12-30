@@ -24,7 +24,15 @@ async function deleteItem(userCart, name) {
 }
 
 // -> remover um item - diminui um item
-async function removeItem(userCart, index) {}
+async function removeItem(userCart, index) {
+  // transforma o índice visual do usuário para o índice do backend
+  const deleteIndex = index - 1;
+
+  // verifica se é um índice válido dentro do carrinho
+  if (deleteIndex >= 0 && deleteIndex < userCart.length) {
+    userCart.splice(deleteIndex, 1);
+  }
+}
 
 // -> mostrar todos os items do carrinho
 async function displaycart(userCart) {
