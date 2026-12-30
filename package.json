@@ -1,0 +1,19 @@
+{
+  "name": "carrinho-de-compras-da-shopee-com-nodejs",
+  "version": "1.0.0",
+  "description": "Sistema de carrinho de compras inspirado na Shopee executado no terminal com Node.js",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "esm",
+    "shopee",
+    "dio"
+  ],
+  "author": "",
+  "license": "ISC"
+}
