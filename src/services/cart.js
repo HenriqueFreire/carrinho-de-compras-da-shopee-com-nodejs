@@ -26,4 +26,16 @@ async function deleteItem(userCart, name) {
 // -> remover um item - diminui um item
 async function removeItem(userCart, index) {}
 
-export { addItem, calculateTotal, deleteItem, removeItem };
+// -> mostrar todos os items do carrinho
+async function displaycart(userCart) {
+  console.log("\nShopee cart list:");
+  userCart.forEach((item, index) => {
+    console.log(
+      `${index + 1}. ${item.name} - R$ ${item.price} | ${
+        item.quantity
+      }x | Subtotal = ${item.subtotal()}`
+    );
+  });
+}
+
+export { addItem, calculateTotal, deleteItem, removeItem, displaycart };
