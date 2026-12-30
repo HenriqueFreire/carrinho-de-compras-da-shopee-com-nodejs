@@ -11,7 +11,7 @@ async function calculateTotal(userCart) {
   console.log("\nShopee Cart TOTAL IS:");
 
   const result = userCart.reduce((total, item) => total + item.subtotal(), 0);
-  console.log(`🎁 Total: ${result}`);
+  console.log(`🎁 Total: R$ ${result.toFixed(2)}`);
 }
 
 // -> deletar item do carrinho
@@ -52,9 +52,9 @@ async function displaycart(userCart) {
   console.log("\nShopee cart list:");
   userCart.forEach((item, index) => {
     console.log(
-      `${index + 1}. ${item.name} - R$ ${item.price} | ${
+      `${index + 1}. ${item.name} - R$ ${item.price.toFixed(2)} | ${
         item.quantity
-      }x | Subtotal = ${item.subtotal()}`
+      }x | Subtotal = R$ ${item.subtotal().toFixed(2)}`
     );
   });
 }
